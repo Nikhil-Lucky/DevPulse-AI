@@ -80,7 +80,8 @@ function isolationForest(features,seed=42,numTrees=100){
  const trees=[];for(let t=0;t<numTrees;t++){const ids=features.map((_,i)=>i);for(let i=0;i<sampleSize;i++){const j=i+Math.floor(rand()*(ids.length-i));[ids[i],ids[j]]=[ids[j],ids[i]]}trees.push(grow(ids.slice(0,sampleSize),0))}
  return features.map(row=>2**(-(trees.reduce((s,t)=>s+depth(t,row),0)/trees.length)/(c(sampleSize)||1)));
 }
-export function analyze(rows,opts={}){
+export function analyze(rows,opts={},onProgress=()=>{}){
+ onProgress(1);
  const contamination=opts.contamination??.1,eps=opts.eps??.50,minPts=opts.minPts??3;
  const normalized=rows.map(r=>normalize(r.message)),map=new Map();
  rows.forEach((r,i)=>{const key=normalized[i]||'(empty)';if(!map.has(key))map.set(key,{key,rows:[]});map.get(key).rows.push(i)});
@@ -88,9 +89,11 @@ export function analyze(rows,opts={}){
  templates.forEach((t,i)=>{t.rows.forEach(r=>clusterByRow[r]=labels[i]);freq.set(t.key,t.rows.length)});
  rows.forEach(r=>{const b=r.time===null?null:Math.floor(r.time/60000);if(b!==null)density.set(b,(density.get(b)||0)+1);services.set(r.service,(services.get(r.service)||0)+1)});
  const f=rows.map((r,i)=>[Math.log1p(freq.get(normalized[i])||1),Math.log1p(r.message.length),Math.log1p(r.latency),({DEBUG:0,TRACE:0,INFO:1,WARN:2,ERROR:3,FATAL:4,UNKNOWN:1}[r.level]),Math.log1p(services.get(r.service)),r.time===null?0:Math.log1p(density.get(Math.floor(r.time/60000))||0),(r.message.match(/\d/g)||[]).length/Math.max(1,r.message.length),(r.message.match(/[^\w\s]/g)||[]).length/Math.max(1,r.message.length),new Set(normalized[i].split(' ')).size]);
+ onProgress(2);
  const scores=isolationForest(f);
  const order=scores.map((s,i)=>[s,i]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);const flags=new Set();
  if(rows.length>=5&&order[0][0]-order.at(-1)[0]>1e-7){const n=Math.max(1,Math.ceil(rows.length*contamination)),cut=order[n-1][0];order.forEach(([s,i])=>{if(s>=cut&&s>order.at(-1)[0]+1e-7)flags.add(i)})}
+ onProgress(3);
  const entries=rows.map((r,i)=>({...r,score:scores[i],anomaly:flags.has(i),cluster:clusterByRow[i]}));
  const clusters=new Map();
  entries.forEach(r=>{if(r.cluster<0)return;if(!clusters.has(r.cluster))clusters.set(r.cluster,{id:r.cluster,entries:[]});clusters.get(r.cluster).entries.push(r)});
