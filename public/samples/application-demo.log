@@ -1,0 +1,720 @@
+2026-12-28T08:00:02+00:00 INFO [inventory-service] Inventory sync completed items=7326 latency=53ms
+2026-12-28T08:00:11+00:00 ERROR [database] Database connection timeout pool exhausted latency=1137ms
+2026-12-28T08:00:24+00:00 INFO [auth-service] User session validated successfully user_id=9850 latency=23ms
+2026-12-28T08:00:38+00:00 WARN [auth-service] Authentication token expired user_id=794 latency=66ms
+2026-12-28T08:00:40+00:00 INFO [auth-service] User session validated successfully user_id=3116 latency=23ms
+2026-12-28T08:00:51+00:00 WARN [auth-service] Authentication token expired user_id=9279 latency=33ms
+2026-12-28T08:01:05+00:00 INFO [auth-service] User session validated successfully user_id=6442 latency=31ms
+2026-12-28T08:01:18+00:00 WARN [api-gateway] Rate limit approaching for client id=3032 latency=145ms
+2026-12-28T08:01:20+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=973ms
+2026-12-28T08:01:34+00:00 INFO [payment-service] Payment transaction processed order_id=6709 latency=105ms
+2026-12-28T08:01:42+00:00 INFO [auth-service] User session validated successfully user_id=9546 latency=13ms
+2026-12-28T08:01:54+00:00 INFO [payment-service] Payment transaction processed order_id=8637 latency=110ms
+2026-12-28T08:02:08+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=80ms
+2026-12-28T08:02:11+00:00 INFO [auth-service] User session validated successfully user_id=3227 latency=44ms
+2026-12-28T08:02:23+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=56ms
+2026-12-28T08:02:30+00:00 INFO [auth-service] User session validated successfully user_id=5379 latency=34ms
+2026-12-28T08:02:43+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=60ms
+2026-12-28T08:02:51+00:00 INFO [auth-service] User session validated successfully user_id=2418 latency=41ms
+2026-12-28T08:03:00+00:00 INFO [payment-service] Payment transaction processed order_id=8585 latency=72ms
+2026-12-28T08:03:14+00:00 DEBUG [database] Query executed successfully rows=7751 latency=20ms
+2026-12-28T08:03:21+00:00 INFO [auth-service] User session validated successfully user_id=1815 latency=28ms
+2026-12-28T08:03:31+00:00 ERROR [inventory-service] Corrupted inventory checkpoint detected; write halted latency=8465ms
+2026-12-28T08:03:45+00:00 INFO [inventory-service] Inventory sync completed items=9780 latency=85ms
+2026-12-28T08:03:54+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=80ms
+2026-12-28T08:04:01+00:00 INFO [payment-service] Payment transaction processed order_id=7974 latency=63ms
+2026-12-28T08:04:12+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=10094ms
+2026-12-28T08:04:27+00:00 INFO [auth-service] User session validated successfully user_id=1926 latency=45ms
+2026-12-28T08:04:32+00:00 ERROR [external-service] Unrecognized dependency handshake timeout latency=10033ms
+2026-12-28T08:04:43+00:00 INFO [payment-service] Payment transaction processed order_id=6266 latency=61ms
+2026-12-28T08:04:56+00:00 INFO [auth-service] User session validated successfully user_id=3781 latency=19ms
+2026-12-28T08:05:04+00:00 WARN [auth-service] Authentication token expired user_id=9275 latency=40ms
+2026-12-28T08:05:12+00:00 INFO [inventory-service] Inventory sync completed items=931 latency=33ms
+2026-12-28T08:05:27+00:00 INFO [auth-service] User session validated successfully user_id=7975 latency=13ms
+2026-12-28T08:05:34+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=64ms
+2026-12-28T08:05:47+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=68ms
+2026-12-28T08:05:50+00:00 INFO [inventory-service] Inventory sync completed items=1757 latency=52ms
+2026-12-28T08:06:08+00:00 INFO [auth-service] User session validated successfully user_id=8403 latency=28ms
+2026-12-28T08:06:13+00:00 INFO [payment-service] Payment transaction processed order_id=5701 latency=156ms
+2026-12-28T08:06:28+00:00 INFO [payment-service] Payment transaction processed order_id=2225 latency=123ms
+2026-12-28T08:06:33+00:00 INFO [auth-service] User session validated successfully user_id=1272 latency=36ms
+2026-12-28T08:06:48+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=83ms
+2026-12-28T08:06:55+00:00 INFO [payment-service] Payment transaction processed order_id=2505 latency=80ms
+2026-12-28T08:07:08+00:00 WARN [worker] Background job retry scheduled attempt=11 latency=182ms
+2026-12-28T08:07:10+00:00 INFO [payment-service] Payment transaction processed order_id=843 latency=158ms
+2026-12-28T08:07:21+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=67ms
+2026-12-28T08:07:38+00:00 INFO [auth-service] User session validated successfully user_id=6750 latency=48ms
+2026-12-28T08:07:48+00:00 INFO [auth-service] User session validated successfully user_id=857 latency=26ms
+2026-12-28T08:07:58+00:00 INFO [auth-service] User session validated successfully user_id=4611 latency=12ms
+2026-12-28T08:08:03+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=73ms
+2026-12-28T08:08:10+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=77ms
+2026-12-28T08:08:22+00:00 INFO [auth-service] User session validated successfully user_id=6457 latency=34ms
+2026-12-28T08:08:32+00:00 INFO [auth-service] User session validated successfully user_id=8868 latency=26ms
+2026-12-28T08:08:45+00:00 INFO [payment-service] Payment transaction processed order_id=4587 latency=120ms
+2026-12-28T08:08:58+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=74ms
+2026-12-28T08:09:08+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=54ms
+2026-12-28T08:09:11+00:00 INFO [auth-service] User session validated successfully user_id=2728 latency=44ms
+2026-12-28T08:09:26+00:00 INFO [auth-service] User session validated successfully user_id=6238 latency=20ms
+2026-12-28T08:09:37+00:00 INFO [payment-service] Payment transaction processed order_id=6466 latency=142ms
+2026-12-28T08:09:47+00:00 INFO [inventory-service] Inventory sync completed items=5913 latency=56ms
+2026-12-28T08:09:54+00:00 WARN [auth-service] Authentication token expired user_id=1890 latency=39ms
+2026-12-28T08:10:07+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=95ms
+2026-12-28T08:10:14+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=109ms
+2026-12-28T08:10:24+00:00 INFO [inventory-service] Inventory sync completed items=3251 latency=73ms
+2026-12-28T08:10:36+00:00 DEBUG [database] Query executed successfully rows=6650 latency=26ms
+2026-12-28T08:10:47+00:00 WARN [api-gateway] Rate limit approaching for client id=4291 latency=116ms
+2026-12-28T08:10:53+00:00 INFO [payment-service] Payment transaction processed order_id=4770 latency=128ms
+2026-12-28T08:11:00+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=65ms
+2026-12-28T08:11:15+00:00 WARN [api-gateway] Rate limit approaching for client id=2022 latency=164ms
+2026-12-28T08:11:23+00:00 INFO [auth-service] User session validated successfully user_id=2264 latency=14ms
+2026-12-28T08:11:38+00:00 INFO [auth-service] User session validated successfully user_id=1782 latency=20ms
+2026-12-28T08:11:48+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=48ms
+2026-12-28T08:11:55+00:00 DEBUG [database] Query executed successfully rows=207 latency=5ms
+2026-12-28T08:12:02+00:00 WARN [api-gateway] Rate limit approaching for client id=2586 latency=151ms
+2026-12-28T08:12:12+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=68ms
+2026-12-28T08:12:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=99ms
+2026-12-28T08:12:34+00:00 INFO [payment-service] Payment transaction processed order_id=5336 latency=144ms
+2026-12-28T08:12:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=50ms
+2026-12-28T08:12:55+00:00 WARN [api-gateway] Rate limit approaching for client id=8864 latency=142ms
+2026-12-28T08:13:05+00:00 DEBUG [database] Query executed successfully rows=1546 latency=12ms
+2026-12-28T08:13:16+00:00 INFO [inventory-service] Inventory sync completed items=9180 latency=64ms
+2026-12-28T08:13:22+00:00 INFO [auth-service] User session validated successfully user_id=6529 latency=44ms
+2026-12-28T08:13:31+00:00 DEBUG [database] Query executed successfully rows=8816 latency=7ms
+2026-12-28T08:13:42+00:00 WARN [api-gateway] Rate limit approaching for client id=208 latency=147ms
+2026-12-28T08:13:56+00:00 INFO [auth-service] User session validated successfully user_id=453 latency=42ms
+2026-12-28T08:14:06+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=56ms
+2026-12-28T08:14:14+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=60ms
+2026-12-28T08:14:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=56ms
+2026-12-28T08:14:31+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=9697ms
+2026-12-28T08:14:44+00:00 INFO [inventory-service] Inventory sync completed items=7987 latency=110ms
+2026-12-28T08:14:54+00:00 INFO [inventory-service] Inventory sync completed items=4419 latency=77ms
+2026-12-28T08:15:04+00:00 INFO [payment-service] Payment transaction processed order_id=3638 latency=73ms
+2026-12-28T08:15:13+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=81ms
+2026-12-28T08:15:20+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=769ms
+2026-12-28T08:15:38+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=74ms
+2026-12-28T08:15:40+00:00 WARN [api-gateway] Rate limit approaching for client id=1933 latency=160ms
+2026-12-28T08:15:55+00:00 INFO [inventory-service] Inventory sync completed items=5770 latency=83ms
+2026-12-28T08:16:02+00:00 INFO [inventory-service] Inventory sync completed items=3968 latency=130ms
+2026-12-28T08:16:17+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=52ms
+2026-12-28T08:16:24+00:00 WARN [api-gateway] Rate limit approaching for client id=3844 latency=177ms
+2026-12-28T08:16:35+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=278ms
+2026-12-28T08:16:46+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=52ms
+2026-12-28T08:16:52+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=64ms
+2026-12-28T08:17:00+00:00 ERROR [database] Database connection timeout pool exhausted latency=1014ms
+2026-12-28T08:17:11+00:00 DEBUG [database] Query executed successfully rows=22 latency=5ms
+2026-12-28T08:17:27+00:00 INFO [auth-service] User session validated successfully user_id=2234 latency=44ms
+2026-12-28T08:17:33+00:00 INFO [auth-service] User session validated successfully user_id=5223 latency=22ms
+2026-12-28T08:17:41+00:00 INFO [payment-service] Payment transaction processed order_id=3872 latency=157ms
+2026-12-28T08:17:58+00:00 INFO [auth-service] User session validated successfully user_id=2083 latency=29ms
+2026-12-28T08:18:05+00:00 DEBUG [database] Query executed successfully rows=8319 latency=7ms
+2026-12-28T08:18:10+00:00 ERROR [external-service] Unrecognized dependency handshake timeout latency=10395ms
+2026-12-28T08:18:21+00:00 INFO [payment-service] Payment transaction processed order_id=8218 latency=67ms
+2026-12-28T08:18:35+00:00 INFO [payment-service] Payment transaction processed order_id=5849 latency=104ms
+2026-12-28T08:18:43+00:00 DEBUG [database] Query executed successfully rows=1546 latency=14ms
+2026-12-28T08:18:50+00:00 ERROR [database] Database connection timeout pool exhausted latency=1233ms
+2026-12-28T08:19:04+00:00 DEBUG [database] Query executed successfully rows=4467 latency=15ms
+2026-12-28T08:19:15+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=75ms
+2026-12-28T08:19:24+00:00 DEBUG [database] Query executed successfully rows=1604 latency=20ms
+2026-12-28T08:19:32+00:00 WARN [api-gateway] Rate limit approaching for client id=3852 latency=180ms
+2026-12-28T08:19:46+00:00 WARN [api-gateway] Rate limit approaching for client id=7654 latency=173ms
+2026-12-28T08:19:57+00:00 WARN [worker] Background job retry scheduled attempt=7417 latency=122ms
+2026-12-28T08:20:05+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=70ms
+2026-12-28T08:20:12+00:00 INFO [payment-service] Payment transaction processed order_id=7216 latency=123ms
+2026-12-28T08:20:24+00:00 INFO [inventory-service] Inventory sync completed items=9733 latency=80ms
+2026-12-28T08:20:36+00:00 DEBUG [database] Query executed successfully rows=6110 latency=20ms
+2026-12-28T08:20:41+00:00 WARN [worker] Background job retry scheduled attempt=9339 latency=127ms
+2026-12-28T08:20:55+00:00 DEBUG [database] Query executed successfully rows=5676 latency=6ms
+2026-12-28T08:21:07+00:00 INFO [auth-service] User session validated successfully user_id=6367 latency=12ms
+2026-12-28T08:21:13+00:00 INFO [payment-service] Payment transaction processed order_id=831 latency=103ms
+2026-12-28T08:21:22+00:00 INFO [auth-service] User session validated successfully user_id=851 latency=45ms
+2026-12-28T08:21:34+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=88ms
+2026-12-28T08:21:48+00:00 INFO [inventory-service] Inventory sync completed items=2122 latency=95ms
+2026-12-28T08:21:51+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=74ms
+2026-12-28T08:22:00+00:00 INFO [auth-service] User session validated successfully user_id=1520 latency=14ms
+2026-12-28T08:22:11+00:00 WARN [api-gateway] Rate limit approaching for client id=3216 latency=158ms
+2026-12-28T08:22:28+00:00 INFO [payment-service] Payment transaction processed order_id=3763 latency=67ms
+2026-12-28T08:22:32+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=78ms
+2026-12-28T08:22:40+00:00 INFO [auth-service] User session validated successfully user_id=3700 latency=30ms
+2026-12-28T08:22:55+00:00 INFO [inventory-service] Inventory sync completed items=4083 latency=69ms
+2026-12-28T08:23:03+00:00 INFO [auth-service] User session validated successfully user_id=1260 latency=21ms
+2026-12-28T08:23:12+00:00 INFO [auth-service] User session validated successfully user_id=4880 latency=45ms
+2026-12-28T08:23:28+00:00 INFO [payment-service] Payment transaction processed order_id=8705 latency=112ms
+2026-12-28T08:23:33+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=49ms
+2026-12-28T08:23:48+00:00 DEBUG [database] Query executed successfully rows=9607 latency=12ms
+2026-12-28T08:23:54+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=69ms
+2026-12-28T08:24:06+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=69ms
+2026-12-28T08:24:17+00:00 INFO [inventory-service] Inventory sync completed items=1051 latency=72ms
+2026-12-28T08:24:22+00:00 INFO [auth-service] User session validated successfully user_id=667 latency=36ms
+2026-12-28T08:24:34+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=102ms
+2026-12-28T08:24:47+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=73ms
+2026-12-28T08:24:58+00:00 INFO [inventory-service] Inventory sync completed items=3226 latency=129ms
+2026-12-28T08:25:03+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=712ms
+2026-12-28T08:25:11+00:00 ERROR [database] Database connection timeout pool exhausted latency=1075ms
+2026-12-28T08:25:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=86ms
+2026-12-28T08:25:34+00:00 INFO [auth-service] User session validated successfully user_id=4999 latency=46ms
+2026-12-28T08:25:48+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=584ms
+2026-12-28T08:25:57+00:00 DEBUG [database] Query executed successfully rows=7123 latency=17ms
+2026-12-28T08:26:03+00:00 INFO [payment-service] Payment transaction processed order_id=9960 latency=58ms
+2026-12-28T08:26:14+00:00 ERROR [database] Database connection timeout pool exhausted latency=1144ms
+2026-12-28T08:26:21+00:00 INFO [auth-service] User session validated successfully user_id=8499 latency=39ms
+2026-12-28T08:26:36+00:00 ERROR [database] Database connection timeout pool exhausted latency=1447ms
+2026-12-28T08:26:43+00:00 INFO [payment-service] Payment transaction processed order_id=4753 latency=144ms
+2026-12-28T08:26:58+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=59ms
+2026-12-28T08:27:05+00:00 FATAL [payment-service] Transaction rollback interrupted: circuit breaker open latency=11044ms
+2026-12-28T08:27:13+00:00 INFO [inventory-service] Inventory sync completed items=8308 latency=40ms
+2026-12-28T08:27:28+00:00 INFO [auth-service] User session validated successfully user_id=308 latency=39ms
+2026-12-28T08:27:35+00:00 INFO [auth-service] User session validated successfully user_id=6433 latency=30ms
+2026-12-28T08:27:40+00:00 INFO [payment-service] Payment transaction processed order_id=2607 latency=136ms
+2026-12-28T08:27:52+00:00 INFO [auth-service] User session validated successfully user_id=8429 latency=45ms
+2026-12-28T08:28:05+00:00 INFO [inventory-service] Inventory sync completed items=7275 latency=31ms
+2026-12-28T08:28:11+00:00 INFO [inventory-service] Inventory sync completed items=4584 latency=93ms
+2026-12-28T08:28:21+00:00 ERROR [database] Database connection timeout pool exhausted latency=1409ms
+2026-12-28T08:28:38+00:00 WARN [auth-service] Authentication token expired user_id=2144 latency=40ms
+2026-12-28T08:28:42+00:00 INFO [auth-service] User session validated successfully user_id=6115 latency=13ms
+2026-12-28T08:28:55+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=9551ms
+2026-12-28T08:29:03+00:00 WARN [api-gateway] Rate limit approaching for client id=3353 latency=166ms
+2026-12-28T08:29:16+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=48ms
+2026-12-28T08:29:24+00:00 DEBUG [database] Query executed successfully rows=8700 latency=7ms
+2026-12-28T08:29:33+00:00 INFO [auth-service] User session validated successfully user_id=1119 latency=23ms
+2026-12-28T08:29:42+00:00 INFO [auth-service] User session validated successfully user_id=7787 latency=18ms
+2026-12-28T08:29:58+00:00 INFO [payment-service] Payment transaction processed order_id=143 latency=57ms
+2026-12-28T08:30:00+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=69ms
+2026-12-28T08:30:10+00:00 INFO [inventory-service] Inventory sync completed items=4350 latency=67ms
+2026-12-28T08:30:27+00:00 INFO [payment-service] Payment transaction processed order_id=9437 latency=60ms
+2026-12-28T08:30:30+00:00 INFO [auth-service] User session validated successfully user_id=7962 latency=32ms
+2026-12-28T08:30:45+00:00 INFO [payment-service] Payment transaction processed order_id=846 latency=142ms
+2026-12-28T08:30:52+00:00 DEBUG [database] Query executed successfully rows=5109 latency=7ms
+2026-12-28T08:31:05+00:00 ERROR [database] Database connection timeout pool exhausted latency=1394ms
+2026-12-28T08:31:18+00:00 INFO [auth-service] User session validated successfully user_id=3539 latency=26ms
+2026-12-28T08:31:22+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=69ms
+2026-12-28T08:31:33+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=100ms
+2026-12-28T08:31:44+00:00 ERROR [database] Database connection timeout pool exhausted latency=1105ms
+2026-12-28T08:31:56+00:00 WARN [api-gateway] Rate limit approaching for client id=4226 latency=91ms
+2026-12-28T08:32:04+00:00 WARN [worker] Background job retry scheduled attempt=7254 latency=154ms
+2026-12-28T08:32:11+00:00 WARN [worker] Background job retry scheduled attempt=838 latency=183ms
+2026-12-28T08:32:26+00:00 WARN [api-gateway] Rate limit approaching for client id=2520 latency=121ms
+2026-12-28T08:32:32+00:00 DEBUG [database] Query executed successfully rows=2593 latency=21ms
+2026-12-28T08:32:41+00:00 INFO [auth-service] User session validated successfully user_id=4834 latency=33ms
+2026-12-28T08:32:54+00:00 INFO [inventory-service] Inventory sync completed items=8759 latency=127ms
+2026-12-28T08:33:08+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=37ms
+2026-12-28T08:33:12+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=860ms
+2026-12-28T08:33:20+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=99ms
+2026-12-28T08:33:37+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=73ms
+2026-12-28T08:33:44+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=97ms
+2026-12-28T08:33:52+00:00 WARN [api-gateway] Rate limit approaching for client id=1858 latency=109ms
+2026-12-28T08:34:00+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=37ms
+2026-12-28T08:34:13+00:00 INFO [payment-service] Payment transaction processed order_id=7183 latency=95ms
+2026-12-28T08:34:22+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=219ms
+2026-12-28T08:34:36+00:00 WARN [api-gateway] Rate limit approaching for client id=3 latency=160ms
+2026-12-28T08:34:43+00:00 DEBUG [database] Query executed successfully rows=6066 latency=6ms
+2026-12-28T08:34:51+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=343ms
+2026-12-28T08:35:02+00:00 INFO [auth-service] User session validated successfully user_id=7364 latency=15ms
+2026-12-28T08:35:10+00:00 FATAL [auth-service] Authentication key verification service unavailable latency=7994ms
+2026-12-28T08:35:22+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=60ms
+2026-12-28T08:35:36+00:00 INFO [payment-service] Payment transaction processed order_id=9758 latency=133ms
+2026-12-28T08:35:47+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=45ms
+2026-12-28T08:35:55+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=773ms
+2026-12-28T08:36:01+00:00 INFO [payment-service] Payment transaction processed order_id=509 latency=126ms
+2026-12-28T08:36:16+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=51ms
+2026-12-28T08:36:26+00:00 WARN [auth-service] Authentication token expired user_id=3806 latency=71ms
+2026-12-28T08:36:38+00:00 INFO [auth-service] User session validated successfully user_id=5935 latency=39ms
+2026-12-28T08:36:48+00:00 ERROR [database] Database connection timeout pool exhausted latency=910ms
+2026-12-28T08:36:58+00:00 INFO [inventory-service] Inventory sync completed items=7400 latency=70ms
+2026-12-28T08:37:00+00:00 DEBUG [database] Query executed successfully rows=7244 latency=21ms
+2026-12-28T08:37:13+00:00 WARN [api-gateway] Rate limit approaching for client id=9145 latency=125ms
+2026-12-28T08:37:26+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=60ms
+2026-12-28T08:37:31+00:00 WARN [api-gateway] Rate limit approaching for client id=6268 latency=176ms
+2026-12-28T08:37:41+00:00 INFO [auth-service] User session validated successfully user_id=3787 latency=40ms
+2026-12-28T08:37:52+00:00 DEBUG [database] Query executed successfully rows=5838 latency=20ms
+2026-12-28T08:38:02+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=70ms
+2026-12-28T08:38:12+00:00 INFO [inventory-service] Inventory sync completed items=5944 latency=43ms
+2026-12-28T08:38:20+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=260ms
+2026-12-28T08:38:36+00:00 INFO [auth-service] User session validated successfully user_id=4016 latency=13ms
+2026-12-28T08:38:42+00:00 INFO [payment-service] Payment transaction processed order_id=5806 latency=106ms
+2026-12-28T08:38:50+00:00 INFO [payment-service] Payment transaction processed order_id=8175 latency=138ms
+2026-12-28T08:39:00+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=67ms
+2026-12-28T08:39:17+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=52ms
+2026-12-28T08:39:22+00:00 INFO [inventory-service] Inventory sync completed items=4782 latency=45ms
+2026-12-28T08:39:30+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=94ms
+2026-12-28T08:39:46+00:00 INFO [auth-service] User session validated successfully user_id=5359 latency=24ms
+2026-12-28T08:39:51+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=760ms
+2026-12-28T08:40:07+00:00 INFO [inventory-service] Inventory sync completed items=7896 latency=80ms
+2026-12-28T08:40:15+00:00 INFO [inventory-service] Inventory sync completed items=3120 latency=82ms
+2026-12-28T08:40:24+00:00 DEBUG [database] Query executed successfully rows=9597 latency=17ms
+2026-12-28T08:40:34+00:00 DEBUG [database] Query executed successfully rows=7314 latency=13ms
+2026-12-28T08:40:44+00:00 INFO [payment-service] Payment transaction processed order_id=7774 latency=117ms
+2026-12-28T08:40:51+00:00 INFO [inventory-service] Inventory sync completed items=2883 latency=125ms
+2026-12-28T08:41:00+00:00 INFO [payment-service] Payment transaction processed order_id=319 latency=94ms
+2026-12-28T08:41:10+00:00 ERROR [database] Database connection timeout pool exhausted latency=1403ms
+2026-12-28T08:41:26+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=50ms
+2026-12-28T08:41:36+00:00 INFO [auth-service] User session validated successfully user_id=1801 latency=39ms
+2026-12-28T08:41:46+00:00 DEBUG [database] Query executed successfully rows=451 latency=5ms
+2026-12-28T08:41:55+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=59ms
+2026-12-28T08:42:03+00:00 WARN [api-gateway] Rate limit approaching for client id=6735 latency=177ms
+2026-12-28T08:42:14+00:00 ERROR [database] Database connection timeout pool exhausted latency=1051ms
+2026-12-28T08:42:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=71ms
+2026-12-28T08:42:36+00:00 FATAL [database] Unexpected database schema signature mismatch latency=8970ms
+2026-12-28T08:42:45+00:00 ERROR [database] Database connection timeout pool exhausted latency=900ms
+2026-12-28T08:42:58+00:00 WARN [worker] Background job retry scheduled attempt=7533 latency=103ms
+2026-12-28T08:43:02+00:00 INFO [inventory-service] Inventory sync completed items=3772 latency=123ms
+2026-12-28T08:43:14+00:00 INFO [auth-service] User session validated successfully user_id=8264 latency=34ms
+2026-12-28T08:43:20+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=52ms
+2026-12-28T08:43:36+00:00 DEBUG [database] Query executed successfully rows=3175 latency=12ms
+2026-12-28T08:43:44+00:00 INFO [payment-service] Payment transaction processed order_id=9632 latency=131ms
+2026-12-28T08:43:58+00:00 DEBUG [database] Query executed successfully rows=468 latency=5ms
+2026-12-28T08:44:00+00:00 INFO [payment-service] Payment transaction processed order_id=8265 latency=152ms
+2026-12-28T08:44:17+00:00 INFO [inventory-service] Inventory sync completed items=7737 latency=129ms
+2026-12-28T08:44:20+00:00 INFO [payment-service] Payment transaction processed order_id=6101 latency=132ms
+2026-12-28T08:44:33+00:00 WARN [worker] Background job retry scheduled attempt=192 latency=140ms
+2026-12-28T08:44:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=39ms
+2026-12-28T08:44:57+00:00 WARN [auth-service] Authentication token expired user_id=1426 latency=41ms
+2026-12-28T08:45:01+00:00 ERROR [inventory-service] Corrupted inventory checkpoint detected; write halted latency=8423ms
+2026-12-28T08:45:18+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=77ms
+2026-12-28T08:45:26+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=44ms
+2026-12-28T08:45:38+00:00 WARN [api-gateway] Rate limit approaching for client id=2856 latency=92ms
+2026-12-28T08:45:45+00:00 INFO [payment-service] Payment transaction processed order_id=5419 latency=160ms
+2026-12-28T08:45:58+00:00 INFO [payment-service] Payment transaction processed order_id=1422 latency=138ms
+2026-12-28T08:46:04+00:00 WARN [auth-service] Authentication token expired user_id=7009 latency=50ms
+2026-12-28T08:46:17+00:00 INFO [auth-service] User session validated successfully user_id=7284 latency=43ms
+2026-12-28T08:46:27+00:00 DEBUG [database] Query executed successfully rows=4201 latency=13ms
+2026-12-28T08:46:36+00:00 INFO [payment-service] Payment transaction processed order_id=7061 latency=148ms
+2026-12-28T08:46:48+00:00 INFO [payment-service] Payment transaction processed order_id=1036 latency=141ms
+2026-12-28T08:46:50+00:00 INFO [auth-service] User session validated successfully user_id=1916 latency=42ms
+2026-12-28T08:47:01+00:00 FATAL [database] Unexpected database schema signature mismatch latency=9118ms
+2026-12-28T08:47:12+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=66ms
+2026-12-28T08:47:23+00:00 DEBUG [database] Query executed successfully rows=2257 latency=8ms
+2026-12-28T08:47:36+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=93ms
+2026-12-28T08:47:45+00:00 INFO [inventory-service] Inventory sync completed items=9665 latency=67ms
+2026-12-28T08:47:55+00:00 INFO [auth-service] User session validated successfully user_id=1058 latency=47ms
+2026-12-28T08:48:04+00:00 INFO [auth-service] User session validated successfully user_id=5316 latency=43ms
+2026-12-28T08:48:13+00:00 DEBUG [database] Query executed successfully rows=9096 latency=18ms
+2026-12-28T08:48:22+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=88ms
+2026-12-28T08:48:34+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=824ms
+2026-12-28T08:48:45+00:00 INFO [auth-service] User session validated successfully user_id=5793 latency=31ms
+2026-12-28T08:48:53+00:00 INFO [auth-service] User session validated successfully user_id=4087 latency=43ms
+2026-12-28T08:49:06+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=43ms
+2026-12-28T08:49:13+00:00 INFO [auth-service] User session validated successfully user_id=4794 latency=30ms
+2026-12-28T08:49:23+00:00 DEBUG [database] Query executed successfully rows=5884 latency=20ms
+2026-12-28T08:49:30+00:00 INFO [auth-service] User session validated successfully user_id=4880 latency=46ms
+2026-12-28T08:49:44+00:00 WARN [api-gateway] Rate limit approaching for client id=8029 latency=177ms
+2026-12-28T08:49:56+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=878ms
+2026-12-28T08:50:00+00:00 FATAL [database] Replication lag exceeded threshold: shard integrity mismatch latency=13058ms
+2026-12-28T08:50:12+00:00 DEBUG [database] Query executed successfully rows=3068 latency=26ms
+2026-12-28T08:50:23+00:00 INFO [auth-service] User session validated successfully user_id=3156 latency=37ms
+2026-12-28T08:50:30+00:00 INFO [payment-service] Payment transaction processed order_id=777 latency=136ms
+2026-12-28T08:50:41+00:00 INFO [payment-service] Payment transaction processed order_id=5367 latency=139ms
+2026-12-28T08:50:52+00:00 INFO [inventory-service] Inventory sync completed items=379 latency=60ms
+2026-12-28T08:51:02+00:00 INFO [inventory-service] Inventory sync completed items=5368 latency=45ms
+2026-12-28T08:51:14+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=49ms
+2026-12-28T08:51:26+00:00 WARN [api-gateway] Rate limit approaching for client id=6222 latency=113ms
+2026-12-28T08:51:35+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=93ms
+2026-12-28T08:51:41+00:00 WARN [auth-service] Authentication token expired user_id=6744 latency=68ms
+2026-12-28T08:51:52+00:00 INFO [inventory-service] Inventory sync completed items=8122 latency=115ms
+2026-12-28T08:52:04+00:00 INFO [inventory-service] Inventory sync completed items=1137 latency=54ms
+2026-12-28T08:52:16+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=869ms
+2026-12-28T08:52:22+00:00 ERROR [database] Database connection timeout pool exhausted latency=1325ms
+2026-12-28T08:52:36+00:00 INFO [inventory-service] Inventory sync completed items=2567 latency=116ms
+2026-12-28T08:52:41+00:00 INFO [payment-service] Payment transaction processed order_id=731 latency=60ms
+2026-12-28T08:52:54+00:00 INFO [auth-service] User session validated successfully user_id=9291 latency=17ms
+2026-12-28T08:53:00+00:00 INFO [inventory-service] Inventory sync completed items=6945 latency=105ms
+2026-12-28T08:53:10+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=49ms
+2026-12-28T08:53:25+00:00 INFO [inventory-service] Inventory sync completed items=2513 latency=79ms
+2026-12-28T08:53:32+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=93ms
+2026-12-28T08:53:48+00:00 INFO [auth-service] User session validated successfully user_id=244 latency=24ms
+2026-12-28T08:53:50+00:00 INFO [auth-service] User session validated successfully user_id=4184 latency=28ms
+2026-12-28T08:54:04+00:00 INFO [auth-service] User session validated successfully user_id=3601 latency=41ms
+2026-12-28T08:54:10+00:00 INFO [inventory-service] Inventory sync completed items=9400 latency=69ms
+2026-12-28T08:54:21+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=785ms
+2026-12-28T08:54:38+00:00 INFO [auth-service] User session validated successfully user_id=4643 latency=33ms
+2026-12-28T08:54:47+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=35ms
+2026-12-28T08:54:54+00:00 INFO [payment-service] Payment transaction processed order_id=8723 latency=71ms
+2026-12-28T08:55:07+00:00 INFO [inventory-service] Inventory sync completed items=9678 latency=51ms
+2026-12-28T08:55:13+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=55ms
+2026-12-28T08:55:20+00:00 DEBUG [database] Query executed successfully rows=2895 latency=24ms
+2026-12-28T08:55:38+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=59ms
+2026-12-28T08:55:47+00:00 INFO [payment-service] Payment transaction processed order_id=9163 latency=69ms
+2026-12-28T08:55:51+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=883ms
+2026-12-28T08:56:08+00:00 WARN [worker] Background job retry scheduled attempt=1728 latency=142ms
+2026-12-28T08:56:17+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=100ms
+2026-12-28T08:56:21+00:00 WARN [api-gateway] Rate limit approaching for client id=8729 latency=111ms
+2026-12-28T08:56:37+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=110ms
+2026-12-28T08:56:40+00:00 INFO [inventory-service] Inventory sync completed items=608 latency=97ms
+2026-12-28T08:56:57+00:00 INFO [auth-service] User session validated successfully user_id=1612 latency=19ms
+2026-12-28T08:57:02+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=76ms
+2026-12-28T08:57:14+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=93ms
+2026-12-28T08:57:23+00:00 WARN [api-gateway] Rate limit approaching for client id=9118 latency=137ms
+2026-12-28T08:57:31+00:00 INFO [payment-service] Payment transaction processed order_id=7668 latency=81ms
+2026-12-28T08:57:47+00:00 INFO [inventory-service] Inventory sync completed items=9583 latency=55ms
+2026-12-28T08:57:53+00:00 INFO [auth-service] User session validated successfully user_id=584 latency=30ms
+2026-12-28T08:58:04+00:00 INFO [auth-service] User session validated successfully user_id=8704 latency=40ms
+2026-12-28T08:58:15+00:00 INFO [auth-service] User session validated successfully user_id=7951 latency=31ms
+2026-12-28T08:58:28+00:00 INFO [auth-service] User session validated successfully user_id=6716 latency=27ms
+2026-12-28T08:58:35+00:00 ERROR [external-service] Unrecognized dependency handshake timeout latency=10478ms
+2026-12-28T08:58:44+00:00 INFO [inventory-service] Inventory sync completed items=4098 latency=51ms
+2026-12-28T08:58:50+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=82ms
+2026-12-28T08:59:03+00:00 INFO [auth-service] User session validated successfully user_id=674 latency=18ms
+2026-12-28T08:59:13+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=64ms
+2026-12-28T08:59:28+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=110ms
+2026-12-28T08:59:32+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=110ms
+2026-12-28T08:59:40+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=97ms
+2026-12-28T08:59:51+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=65ms
+2026-12-28T09:00:02+00:00 ERROR [database] Database connection timeout pool exhausted latency=1396ms
+2026-12-28T09:00:14+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=47ms
+2026-12-28T09:00:22+00:00 INFO [auth-service] User session validated successfully user_id=1637 latency=19ms
+2026-12-28T09:00:36+00:00 INFO [inventory-service] Inventory sync completed items=6983 latency=76ms
+2026-12-28T09:00:40+00:00 INFO [payment-service] Payment transaction processed order_id=9947 latency=159ms
+2026-12-28T09:00:54+00:00 ERROR [database] Database connection timeout pool exhausted latency=1175ms
+2026-12-28T09:01:06+00:00 DEBUG [database] Query executed successfully rows=810 latency=6ms
+2026-12-28T09:01:17+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=54ms
+2026-12-28T09:01:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=39ms
+2026-12-28T09:01:36+00:00 INFO [auth-service] User session validated successfully user_id=9951 latency=38ms
+2026-12-28T09:01:47+00:00 ERROR [database] Database connection timeout pool exhausted latency=1214ms
+2026-12-28T09:01:58+00:00 WARN [api-gateway] Rate limit approaching for client id=72 latency=103ms
+2026-12-28T09:02:00+00:00 INFO [payment-service] Payment transaction processed order_id=7904 latency=79ms
+2026-12-28T09:02:18+00:00 INFO [inventory-service] Inventory sync completed items=5081 latency=100ms
+2026-12-28T09:02:25+00:00 INFO [inventory-service] Inventory sync completed items=4723 latency=114ms
+2026-12-28T09:02:38+00:00 ERROR [database] Database connection timeout pool exhausted latency=1101ms
+2026-12-28T09:02:41+00:00 WARN [api-gateway] Rate limit approaching for client id=9137 latency=100ms
+2026-12-28T09:02:58+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=52ms
+2026-12-28T09:03:05+00:00 INFO [auth-service] User session validated successfully user_id=4959 latency=13ms
+2026-12-28T09:03:16+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=9799ms
+2026-12-28T09:03:26+00:00 INFO [auth-service] User session validated successfully user_id=5604 latency=17ms
+2026-12-28T09:03:36+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=62ms
+2026-12-28T09:03:45+00:00 INFO [payment-service] Payment transaction processed order_id=7233 latency=59ms
+2026-12-28T09:03:54+00:00 DEBUG [database] Query executed successfully rows=7644 latency=7ms
+2026-12-28T09:04:04+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=54ms
+2026-12-28T09:04:14+00:00 WARN [worker] Background job retry scheduled attempt=3557 latency=100ms
+2026-12-28T09:04:22+00:00 INFO [payment-service] Payment transaction processed order_id=8668 latency=98ms
+2026-12-28T09:04:33+00:00 ERROR [external-service] Unrecognized dependency handshake timeout latency=10042ms
+2026-12-28T09:04:40+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=9919ms
+2026-12-28T09:04:54+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=35ms
+2026-12-28T09:05:03+00:00 INFO [payment-service] Payment transaction processed order_id=2854 latency=82ms
+2026-12-28T09:05:14+00:00 INFO [payment-service] Payment transaction processed order_id=4787 latency=153ms
+2026-12-28T09:05:21+00:00 INFO [payment-service] Payment transaction processed order_id=4416 latency=147ms
+2026-12-28T09:05:35+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=350ms
+2026-12-28T09:05:40+00:00 INFO [auth-service] User session validated successfully user_id=3393 latency=40ms
+2026-12-28T09:05:56+00:00 WARN [api-gateway] Rate limit approaching for client id=8341 latency=176ms
+2026-12-28T09:06:02+00:00 INFO [payment-service] Payment transaction processed order_id=7039 latency=67ms
+2026-12-28T09:06:16+00:00 INFO [payment-service] Payment transaction processed order_id=1972 latency=101ms
+2026-12-28T09:06:23+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=79ms
+2026-12-28T09:06:35+00:00 INFO [inventory-service] Inventory sync completed items=3681 latency=87ms
+2026-12-28T09:06:45+00:00 INFO [payment-service] Payment transaction processed order_id=9796 latency=71ms
+2026-12-28T09:06:51+00:00 DEBUG [database] Query executed successfully rows=7794 latency=12ms
+2026-12-28T09:07:05+00:00 WARN [auth-service] Authentication token expired user_id=6345 latency=38ms
+2026-12-28T09:07:12+00:00 INFO [inventory-service] Inventory sync completed items=6417 latency=52ms
+2026-12-28T09:07:20+00:00 INFO [inventory-service] Inventory sync completed items=9800 latency=54ms
+2026-12-28T09:07:34+00:00 ERROR [database] Database connection timeout pool exhausted latency=1421ms
+2026-12-28T09:07:46+00:00 WARN [worker] Background job retry scheduled attempt=3428 latency=174ms
+2026-12-28T09:07:54+00:00 INFO [auth-service] User session validated successfully user_id=5753 latency=15ms
+2026-12-28T09:08:06+00:00 DEBUG [database] Query executed successfully rows=1996 latency=21ms
+2026-12-28T09:08:17+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=83ms
+2026-12-28T09:08:24+00:00 INFO [auth-service] User session validated successfully user_id=7849 latency=20ms
+2026-12-28T09:08:34+00:00 DEBUG [database] Query executed successfully rows=6745 latency=20ms
+2026-12-28T09:08:40+00:00 WARN [api-gateway] Rate limit approaching for client id=9810 latency=153ms
+2026-12-28T09:08:53+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=66ms
+2026-12-28T09:09:02+00:00 ERROR [inventory-service] Corrupted inventory checkpoint detected; write halted latency=8962ms
+2026-12-28T09:09:18+00:00 INFO [auth-service] User session validated successfully user_id=1845 latency=31ms
+2026-12-28T09:09:22+00:00 INFO [payment-service] Payment transaction processed order_id=8544 latency=113ms
+2026-12-28T09:09:37+00:00 DEBUG [database] Query executed successfully rows=4192 latency=9ms
+2026-12-28T09:09:42+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=39ms
+2026-12-28T09:09:57+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=61ms
+2026-12-28T09:10:00+00:00 INFO [payment-service] Payment transaction processed order_id=6205 latency=132ms
+2026-12-28T09:10:16+00:00 INFO [inventory-service] Inventory sync completed items=7424 latency=67ms
+2026-12-28T09:10:28+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=44ms
+2026-12-28T09:10:32+00:00 INFO [inventory-service] Inventory sync completed items=9670 latency=95ms
+2026-12-28T09:10:47+00:00 INFO [auth-service] User session validated successfully user_id=6515 latency=43ms
+2026-12-28T09:10:54+00:00 INFO [inventory-service] Inventory sync completed items=6825 latency=73ms
+2026-12-28T09:11:08+00:00 INFO [payment-service] Payment transaction processed order_id=6088 latency=59ms
+2026-12-28T09:11:14+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=77ms
+2026-12-28T09:11:23+00:00 INFO [payment-service] Payment transaction processed order_id=418 latency=70ms
+2026-12-28T09:11:37+00:00 WARN [api-gateway] Rate limit approaching for client id=4182 latency=171ms
+2026-12-28T09:11:40+00:00 DEBUG [database] Query executed successfully rows=4872 latency=15ms
+2026-12-28T09:11:56+00:00 INFO [auth-service] User session validated successfully user_id=4733 latency=45ms
+2026-12-28T09:12:07+00:00 INFO [auth-service] User session validated successfully user_id=9002 latency=33ms
+2026-12-28T09:12:18+00:00 INFO [auth-service] User session validated successfully user_id=5814 latency=39ms
+2026-12-28T09:12:26+00:00 INFO [auth-service] User session validated successfully user_id=8913 latency=41ms
+2026-12-28T09:12:38+00:00 INFO [payment-service] Payment transaction processed order_id=9156 latency=61ms
+2026-12-28T09:12:43+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=80ms
+2026-12-28T09:12:52+00:00 ERROR [database] Database connection timeout pool exhausted latency=1074ms
+2026-12-28T09:13:03+00:00 DEBUG [database] Query executed successfully rows=8169 latency=7ms
+2026-12-28T09:13:11+00:00 INFO [inventory-service] Inventory sync completed items=5484 latency=31ms
+2026-12-28T09:13:27+00:00 WARN [api-gateway] Rate limit approaching for client id=6028 latency=141ms
+2026-12-28T09:13:31+00:00 INFO [auth-service] User session validated successfully user_id=8482 latency=32ms
+2026-12-28T09:13:44+00:00 WARN [worker] Background job retry scheduled attempt=1904 latency=142ms
+2026-12-28T09:13:54+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=90ms
+2026-12-28T09:14:05+00:00 INFO [payment-service] Payment transaction processed order_id=5352 latency=60ms
+2026-12-28T09:14:10+00:00 ERROR [inventory-service] Corrupted inventory checkpoint detected; write halted latency=8909ms
+2026-12-28T09:14:25+00:00 WARN [api-gateway] Rate limit approaching for client id=6786 latency=160ms
+2026-12-28T09:14:35+00:00 INFO [inventory-service] Inventory sync completed items=3864 latency=71ms
+2026-12-28T09:14:42+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=97ms
+2026-12-28T09:14:56+00:00 INFO [auth-service] User session validated successfully user_id=820 latency=24ms
+2026-12-28T09:15:05+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=85ms
+2026-12-28T09:15:13+00:00 INFO [inventory-service] Inventory sync completed items=1323 latency=88ms
+2026-12-28T09:15:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=73ms
+2026-12-28T09:15:34+00:00 INFO [inventory-service] Inventory sync completed items=3444 latency=67ms
+2026-12-28T09:15:43+00:00 INFO [payment-service] Payment transaction processed order_id=6196 latency=137ms
+2026-12-28T09:15:54+00:00 WARN [worker] Background job retry scheduled attempt=682 latency=158ms
+2026-12-28T09:16:05+00:00 INFO [inventory-service] Inventory sync completed items=6706 latency=34ms
+2026-12-28T09:16:17+00:00 INFO [auth-service] User session validated successfully user_id=6900 latency=30ms
+2026-12-28T09:16:26+00:00 INFO [auth-service] User session validated successfully user_id=8957 latency=14ms
+2026-12-28T09:16:31+00:00 INFO [auth-service] User session validated successfully user_id=3433 latency=26ms
+2026-12-28T09:16:46+00:00 WARN [auth-service] Authentication token expired user_id=1848 latency=73ms
+2026-12-28T09:16:53+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=56ms
+2026-12-28T09:17:01+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=639ms
+2026-12-28T09:17:14+00:00 INFO [payment-service] Payment transaction processed order_id=3019 latency=58ms
+2026-12-28T09:17:22+00:00 WARN [api-gateway] Rate limit approaching for client id=7559 latency=128ms
+2026-12-28T09:17:31+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=51ms
+2026-12-28T09:17:41+00:00 INFO [auth-service] User session validated successfully user_id=1067 latency=29ms
+2026-12-28T09:17:55+00:00 INFO [auth-service] User session validated successfully user_id=4644 latency=23ms
+2026-12-28T09:18:07+00:00 ERROR [database] Database connection timeout pool exhausted latency=1325ms
+2026-12-28T09:18:11+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=38ms
+2026-12-28T09:18:22+00:00 INFO [inventory-service] Inventory sync completed items=9980 latency=70ms
+2026-12-28T09:18:34+00:00 INFO [auth-service] User session validated successfully user_id=1947 latency=17ms
+2026-12-28T09:18:47+00:00 DEBUG [database] Query executed successfully rows=5211 latency=24ms
+2026-12-28T09:18:56+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=42ms
+2026-12-28T09:19:00+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=545ms
+2026-12-28T09:19:13+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=49ms
+2026-12-28T09:19:23+00:00 INFO [payment-service] Payment transaction processed order_id=9775 latency=58ms
+2026-12-28T09:19:31+00:00 INFO [payment-service] Payment transaction processed order_id=9742 latency=146ms
+2026-12-28T09:19:46+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=102ms
+2026-12-28T09:19:51+00:00 INFO [auth-service] User session validated successfully user_id=7721 latency=44ms
+2026-12-28T09:20:02+00:00 INFO [auth-service] User session validated successfully user_id=3950 latency=47ms
+2026-12-28T09:20:15+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=81ms
+2026-12-28T09:20:28+00:00 DEBUG [database] Query executed successfully rows=1066 latency=8ms
+2026-12-28T09:20:30+00:00 INFO [auth-service] User session validated successfully user_id=7309 latency=26ms
+2026-12-28T09:20:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=89ms
+2026-12-28T09:20:57+00:00 INFO [auth-service] User session validated successfully user_id=2717 latency=22ms
+2026-12-28T09:21:01+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=35ms
+2026-12-28T09:21:16+00:00 INFO [inventory-service] Inventory sync completed items=4509 latency=32ms
+2026-12-28T09:21:21+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=65ms
+2026-12-28T09:21:38+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=227ms
+2026-12-28T09:21:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=108ms
+2026-12-28T09:21:51+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=822ms
+2026-12-28T09:22:08+00:00 INFO [auth-service] User session validated successfully user_id=324 latency=14ms
+2026-12-28T09:22:12+00:00 INFO [auth-service] User session validated successfully user_id=3056 latency=26ms
+2026-12-28T09:22:22+00:00 INFO [payment-service] Payment transaction processed order_id=2033 latency=132ms
+2026-12-28T09:22:37+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=87ms
+2026-12-28T09:22:40+00:00 INFO [auth-service] User session validated successfully user_id=6032 latency=35ms
+2026-12-28T09:22:50+00:00 INFO [payment-service] Payment transaction processed order_id=4816 latency=119ms
+2026-12-28T09:23:01+00:00 INFO [auth-service] User session validated successfully user_id=5925 latency=37ms
+2026-12-28T09:23:15+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=88ms
+2026-12-28T09:23:27+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=59ms
+2026-12-28T09:23:35+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=59ms
+2026-12-28T09:23:43+00:00 INFO [auth-service] User session validated successfully user_id=9560 latency=33ms
+2026-12-28T09:23:58+00:00 INFO [auth-service] User session validated successfully user_id=5968 latency=39ms
+2026-12-28T09:24:06+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=865ms
+2026-12-28T09:24:17+00:00 INFO [auth-service] User session validated successfully user_id=1283 latency=38ms
+2026-12-28T09:24:26+00:00 DEBUG [database] Query executed successfully rows=4737 latency=12ms
+2026-12-28T09:24:37+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=66ms
+2026-12-28T09:24:42+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=110ms
+2026-12-28T09:24:58+00:00 ERROR [database] Database connection timeout pool exhausted latency=1120ms
+2026-12-28T09:25:06+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=957ms
+2026-12-28T09:25:10+00:00 INFO [inventory-service] Inventory sync completed items=8468 latency=97ms
+2026-12-28T09:25:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=55ms
+2026-12-28T09:25:38+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=104ms
+2026-12-28T09:25:44+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=82ms
+2026-12-28T09:25:55+00:00 DEBUG [database] Query executed successfully rows=6600 latency=11ms
+2026-12-28T09:26:08+00:00 DEBUG [database] Query executed successfully rows=1760 latency=20ms
+2026-12-28T09:26:11+00:00 INFO [auth-service] User session validated successfully user_id=966 latency=46ms
+2026-12-28T09:26:23+00:00 INFO [payment-service] Payment transaction processed order_id=8952 latency=105ms
+2026-12-28T09:26:36+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=103ms
+2026-12-28T09:26:44+00:00 INFO [auth-service] User session validated successfully user_id=754 latency=39ms
+2026-12-28T09:26:58+00:00 INFO [inventory-service] Inventory sync completed items=9144 latency=122ms
+2026-12-28T09:27:01+00:00 INFO [auth-service] User session validated successfully user_id=5237 latency=40ms
+2026-12-28T09:27:15+00:00 WARN [auth-service] Authentication token expired user_id=5387 latency=37ms
+2026-12-28T09:27:25+00:00 INFO [auth-service] User session validated successfully user_id=1254 latency=43ms
+2026-12-28T09:27:37+00:00 INFO [payment-service] Payment transaction processed order_id=4953 latency=82ms
+2026-12-28T09:27:47+00:00 INFO [payment-service] Payment transaction processed order_id=7783 latency=143ms
+2026-12-28T09:27:54+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=108ms
+2026-12-28T09:28:05+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=81ms
+2026-12-28T09:28:10+00:00 DEBUG [database] Query executed successfully rows=2795 latency=21ms
+2026-12-28T09:28:21+00:00 DEBUG [database] Query executed successfully rows=6001 latency=26ms
+2026-12-28T09:28:32+00:00 INFO [auth-service] User session validated successfully user_id=8592 latency=14ms
+2026-12-28T09:28:47+00:00 INFO [inventory-service] Inventory sync completed items=9307 latency=79ms
+2026-12-28T09:28:51+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=35ms
+2026-12-28T09:29:06+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=100ms
+2026-12-28T09:29:12+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=55ms
+2026-12-28T09:29:25+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=106ms
+2026-12-28T09:29:36+00:00 INFO [inventory-service] Inventory sync completed items=3781 latency=31ms
+2026-12-28T09:29:44+00:00 INFO [payment-service] Payment transaction processed order_id=5370 latency=115ms
+2026-12-28T09:29:52+00:00 INFO [payment-service] Payment transaction processed order_id=9442 latency=90ms
+2026-12-28T09:30:01+00:00 INFO [payment-service] Payment transaction processed order_id=4068 latency=87ms
+2026-12-28T09:30:17+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=794ms
+2026-12-28T09:30:21+00:00 DEBUG [database] Query executed successfully rows=7416 latency=15ms
+2026-12-28T09:30:32+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=654ms
+2026-12-28T09:30:43+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=59ms
+2026-12-28T09:30:53+00:00 INFO [inventory-service] Inventory sync completed items=1820 latency=90ms
+2026-12-28T09:31:04+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=943ms
+2026-12-28T09:31:17+00:00 INFO [auth-service] User session validated successfully user_id=2709 latency=18ms
+2026-12-28T09:31:28+00:00 INFO [payment-service] Payment transaction processed order_id=555 latency=55ms
+2026-12-28T09:31:37+00:00 WARN [api-gateway] Rate limit approaching for client id=3394 latency=125ms
+2026-12-28T09:31:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=77ms
+2026-12-28T09:31:56+00:00 DEBUG [database] Query executed successfully rows=3765 latency=14ms
+2026-12-28T09:32:06+00:00 INFO [inventory-service] Inventory sync completed items=5519 latency=91ms
+2026-12-28T09:32:17+00:00 INFO [inventory-service] Inventory sync completed items=2250 latency=56ms
+2026-12-28T09:32:26+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=94ms
+2026-12-28T09:32:33+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=102ms
+2026-12-28T09:32:45+00:00 INFO [auth-service] User session validated successfully user_id=5273 latency=17ms
+2026-12-28T09:32:52+00:00 WARN [api-gateway] Rate limit approaching for client id=9588 latency=113ms
+2026-12-28T09:33:08+00:00 INFO [payment-service] Payment transaction processed order_id=3745 latency=119ms
+2026-12-28T09:33:16+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=82ms
+2026-12-28T09:33:23+00:00 DEBUG [database] Query executed successfully rows=2356 latency=19ms
+2026-12-28T09:33:30+00:00 DEBUG [database] Query executed successfully rows=370 latency=10ms
+2026-12-28T09:33:40+00:00 INFO [inventory-service] Inventory sync completed items=9477 latency=119ms
+2026-12-28T09:33:50+00:00 WARN [auth-service] Authentication token expired user_id=3211 latency=71ms
+2026-12-28T09:34:01+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=86ms
+2026-12-28T09:34:12+00:00 INFO [payment-service] Payment transaction processed order_id=2142 latency=73ms
+2026-12-28T09:34:24+00:00 DEBUG [database] Query executed successfully rows=3987 latency=7ms
+2026-12-28T09:34:33+00:00 INFO [payment-service] Payment transaction processed order_id=105 latency=117ms
+2026-12-28T09:34:43+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=87ms
+2026-12-28T09:34:52+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=84ms
+2026-12-28T09:35:07+00:00 WARN [worker] Background job retry scheduled attempt=1048 latency=229ms
+2026-12-28T09:35:12+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=73ms
+2026-12-28T09:35:24+00:00 WARN [api-gateway] Rate limit approaching for client id=2002 latency=169ms
+2026-12-28T09:35:35+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=48ms
+2026-12-28T09:35:44+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=102ms
+2026-12-28T09:35:54+00:00 INFO [inventory-service] Inventory sync completed items=5548 latency=41ms
+2026-12-28T09:36:07+00:00 INFO [auth-service] User session validated successfully user_id=100 latency=26ms
+2026-12-28T09:36:12+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=267ms
+2026-12-28T09:36:26+00:00 DEBUG [database] Query executed successfully rows=5271 latency=21ms
+2026-12-28T09:36:35+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=93ms
+2026-12-28T09:36:45+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=596ms
+2026-12-28T09:36:53+00:00 INFO [payment-service] Payment transaction processed order_id=7613 latency=124ms
+2026-12-28T09:37:08+00:00 INFO [auth-service] User session validated successfully user_id=1582 latency=27ms
+2026-12-28T09:37:12+00:00 DEBUG [database] Query executed successfully rows=838 latency=26ms
+2026-12-28T09:37:27+00:00 INFO [auth-service] User session validated successfully user_id=4885 latency=17ms
+2026-12-28T09:37:32+00:00 INFO [payment-service] Payment transaction processed order_id=8435 latency=157ms
+2026-12-28T09:37:40+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=916ms
+2026-12-28T09:37:57+00:00 WARN [worker] Background job retry scheduled attempt=5325 latency=208ms
+2026-12-28T09:38:02+00:00 INFO [auth-service] User session validated successfully user_id=918 latency=39ms
+2026-12-28T09:38:18+00:00 DEBUG [database] Query executed successfully rows=3690 latency=25ms
+2026-12-28T09:38:22+00:00 WARN [api-gateway] Rate limit approaching for client id=3099 latency=135ms
+2026-12-28T09:38:31+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=52ms
+2026-12-28T09:38:48+00:00 DEBUG [database] Query executed successfully rows=9120 latency=26ms
+2026-12-28T09:38:55+00:00 WARN [worker] Background job retry scheduled attempt=2289 latency=166ms
+2026-12-28T09:39:08+00:00 INFO [inventory-service] Inventory sync completed items=7427 latency=106ms
+2026-12-28T09:39:16+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=9618ms
+2026-12-28T09:39:20+00:00 INFO [payment-service] Payment transaction processed order_id=2502 latency=97ms
+2026-12-28T09:39:38+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=110ms
+2026-12-28T09:39:43+00:00 DEBUG [database] Query executed successfully rows=815 latency=17ms
+2026-12-28T09:39:57+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=75ms
+2026-12-28T09:40:07+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=37ms
+2026-12-28T09:40:15+00:00 ERROR [inventory-service] Corrupted inventory checkpoint detected; write halted latency=8879ms
+2026-12-28T09:40:20+00:00 DEBUG [database] Query executed successfully rows=2145 latency=24ms
+2026-12-28T09:40:36+00:00 INFO [auth-service] User session validated successfully user_id=1925 latency=18ms
+2026-12-28T09:40:41+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=77ms
+2026-12-28T09:40:55+00:00 DEBUG [database] Query executed successfully rows=7544 latency=6ms
+2026-12-28T09:41:00+00:00 INFO [auth-service] User session validated successfully user_id=5239 latency=46ms
+2026-12-28T09:41:17+00:00 INFO [auth-service] User session validated successfully user_id=8467 latency=44ms
+2026-12-28T09:41:27+00:00 INFO [auth-service] User session validated successfully user_id=2013 latency=44ms
+2026-12-28T09:41:38+00:00 ERROR [database] Database connection timeout pool exhausted latency=1083ms
+2026-12-28T09:41:47+00:00 INFO [payment-service] Payment transaction processed order_id=3975 latency=154ms
+2026-12-28T09:41:56+00:00 INFO [auth-service] User session validated successfully user_id=953 latency=31ms
+2026-12-28T09:42:02+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=85ms
+2026-12-28T09:42:11+00:00 INFO [auth-service] User session validated successfully user_id=5550 latency=39ms
+2026-12-28T09:42:26+00:00 INFO [payment-service] Payment transaction processed order_id=5589 latency=127ms
+2026-12-28T09:42:35+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=96ms
+2026-12-28T09:42:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=96ms
+2026-12-28T09:42:52+00:00 WARN [api-gateway] Rate limit approaching for client id=1378 latency=162ms
+2026-12-28T09:43:07+00:00 INFO [auth-service] User session validated successfully user_id=7181 latency=34ms
+2026-12-28T09:43:12+00:00 INFO [inventory-service] Inventory sync completed items=4805 latency=70ms
+2026-12-28T09:43:20+00:00 INFO [payment-service] Payment transaction processed order_id=8340 latency=95ms
+2026-12-28T09:43:37+00:00 WARN [worker] Background job retry scheduled attempt=5351 latency=139ms
+2026-12-28T09:43:46+00:00 INFO [auth-service] User session validated successfully user_id=9958 latency=38ms
+2026-12-28T09:43:52+00:00 WARN [worker] Background job retry scheduled attempt=4609 latency=222ms
+2026-12-28T09:44:00+00:00 INFO [inventory-service] Inventory sync completed items=8646 latency=88ms
+2026-12-28T09:44:14+00:00 INFO [payment-service] Payment transaction processed order_id=5194 latency=114ms
+2026-12-28T09:44:24+00:00 INFO [auth-service] User session validated successfully user_id=1508 latency=44ms
+2026-12-28T09:44:31+00:00 DEBUG [database] Query executed successfully rows=6278 latency=13ms
+2026-12-28T09:44:43+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=44ms
+2026-12-28T09:44:54+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=987ms
+2026-12-28T09:45:01+00:00 INFO [auth-service] User session validated successfully user_id=4162 latency=40ms
+2026-12-28T09:45:15+00:00 DEBUG [database] Query executed successfully rows=5877 latency=10ms
+2026-12-28T09:45:27+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=42ms
+2026-12-28T09:45:35+00:00 INFO [auth-service] User session validated successfully user_id=7464 latency=15ms
+2026-12-28T09:45:43+00:00 ERROR [database] Database connection timeout pool exhausted latency=986ms
+2026-12-28T09:45:52+00:00 INFO [auth-service] User session validated successfully user_id=2735 latency=15ms
+2026-12-28T09:46:01+00:00 INFO [inventory-service] Inventory sync completed items=389 latency=69ms
+2026-12-28T09:46:15+00:00 INFO [payment-service] Payment transaction processed order_id=4957 latency=134ms
+2026-12-28T09:46:26+00:00 WARN [api-gateway] Rate limit approaching for client id=2995 latency=144ms
+2026-12-28T09:46:37+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=88ms
+2026-12-28T09:46:46+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=66ms
+2026-12-28T09:46:57+00:00 INFO [auth-service] User session validated successfully user_id=725 latency=24ms
+2026-12-28T09:47:08+00:00 ERROR [inventory-service] Stock reservation failed due to lock conflict latency=323ms
+2026-12-28T09:47:16+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=94ms
+2026-12-28T09:47:26+00:00 DEBUG [database] Query executed successfully rows=3630 latency=5ms
+2026-12-28T09:47:35+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=83ms
+2026-12-28T09:47:46+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=76ms
+2026-12-28T09:47:52+00:00 INFO [auth-service] User session validated successfully user_id=3585 latency=18ms
+2026-12-28T09:48:01+00:00 INFO [payment-service] Payment transaction processed order_id=1292 latency=157ms
+2026-12-28T09:48:15+00:00 ERROR [worker] Job process terminated by out of memory condition latency=12566ms
+2026-12-28T09:48:26+00:00 INFO [payment-service] Payment transaction processed order_id=3604 latency=135ms
+2026-12-28T09:48:32+00:00 DEBUG [database] Query executed successfully rows=2564 latency=5ms
+2026-12-28T09:48:43+00:00 INFO [auth-service] User session validated successfully user_id=323 latency=26ms
+2026-12-28T09:48:56+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=62ms
+2026-12-28T09:49:02+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=58ms
+2026-12-28T09:49:16+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=44ms
+2026-12-28T09:49:27+00:00 ERROR [database] Database connection timeout pool exhausted latency=1111ms
+2026-12-28T09:49:32+00:00 INFO [payment-service] Payment transaction processed order_id=318 latency=107ms
+2026-12-28T09:49:40+00:00 ERROR [database] Database connection timeout pool exhausted latency=1131ms
+2026-12-28T09:49:51+00:00 INFO [payment-service] Payment transaction processed order_id=1899 latency=74ms
+2026-12-28T09:50:08+00:00 INFO [auth-service] User session validated successfully user_id=5272 latency=31ms
+2026-12-28T09:50:16+00:00 ERROR [api-gateway] Unexpected request burst from upstream proxy: payload validation failed latency=9546ms
+2026-12-28T09:50:24+00:00 WARN [api-gateway] Rate limit approaching for client id=9992 latency=127ms
+2026-12-28T09:50:36+00:00 INFO [inventory-service] Inventory sync completed items=2118 latency=40ms
+2026-12-28T09:50:48+00:00 INFO [auth-service] User session validated successfully user_id=9207 latency=45ms
+2026-12-28T09:50:56+00:00 INFO [auth-service] User session validated successfully user_id=7528 latency=14ms
+2026-12-28T09:51:08+00:00 INFO [auth-service] User session validated successfully user_id=827 latency=18ms
+2026-12-28T09:51:17+00:00 INFO [auth-service] User session validated successfully user_id=4468 latency=32ms
+2026-12-28T09:51:28+00:00 INFO [payment-service] Payment transaction processed order_id=9882 latency=111ms
+2026-12-28T09:51:38+00:00 INFO [inventory-service] Inventory sync completed items=6436 latency=112ms
+2026-12-28T09:51:46+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=84ms
+2026-12-28T09:51:53+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=41ms
+2026-12-28T09:52:00+00:00 ERROR [external-service] Unrecognized dependency handshake timeout latency=10058ms
+2026-12-28T09:52:10+00:00 INFO [auth-service] User session validated successfully user_id=5624 latency=33ms
+2026-12-28T09:52:27+00:00 DEBUG [database] Query executed successfully rows=8188 latency=26ms
+2026-12-28T09:52:37+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=96ms
+2026-12-28T09:52:45+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=37ms
+2026-12-28T09:52:57+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=93ms
+2026-12-28T09:53:01+00:00 INFO [auth-service] User session validated successfully user_id=4968 latency=44ms
+2026-12-28T09:53:17+00:00 WARN [api-gateway] Rate limit approaching for client id=2672 latency=159ms
+2026-12-28T09:53:26+00:00 INFO [auth-service] User session validated successfully user_id=6910 latency=17ms
+2026-12-28T09:53:30+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=49ms
+2026-12-28T09:53:43+00:00 WARN [worker] Background job retry scheduled attempt=5398 latency=135ms
+2026-12-28T09:53:57+00:00 INFO [payment-service] Payment transaction processed order_id=6705 latency=60ms
+2026-12-28T09:54:00+00:00 INFO [payment-service] Payment transaction processed order_id=9018 latency=122ms
+2026-12-28T09:54:15+00:00 INFO [inventory-service] Inventory sync completed items=9951 latency=45ms
+2026-12-28T09:54:27+00:00 WARN [worker] Background job retry scheduled attempt=604 latency=230ms
+2026-12-28T09:54:37+00:00 DEBUG [database] Query executed successfully rows=9150 latency=20ms
+2026-12-28T09:54:43+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=46ms
+2026-12-28T09:54:58+00:00 INFO [payment-service] Payment transaction processed order_id=8298 latency=91ms
+2026-12-28T09:55:06+00:00 WARN [api-gateway] Rate limit approaching for client id=4500 latency=133ms
+2026-12-28T09:55:14+00:00 INFO [payment-service] Payment transaction processed order_id=7800 latency=158ms
+2026-12-28T09:55:27+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=104ms
+2026-12-28T09:55:34+00:00 DEBUG [database] Query executed successfully rows=5266 latency=11ms
+2026-12-28T09:55:41+00:00 INFO [payment-service] Payment transaction processed order_id=313 latency=88ms
+2026-12-28T09:55:58+00:00 INFO [inventory-service] Inventory sync completed items=1726 latency=109ms
+2026-12-28T09:56:04+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=94ms
+2026-12-28T09:56:10+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=100ms
+2026-12-28T09:56:23+00:00 INFO [auth-service] User session validated successfully user_id=194 latency=46ms
+2026-12-28T09:56:38+00:00 DEBUG [database] Query executed successfully rows=9075 latency=19ms
+2026-12-28T09:56:41+00:00 WARN [auth-service] Authentication token expired user_id=2383 latency=50ms
+2026-12-28T09:56:50+00:00 ERROR [inventory-service] Corrupted inventory checkpoint detected; write halted latency=8625ms
+2026-12-28T09:57:01+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=664ms
+2026-12-28T09:57:15+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=109ms
+2026-12-28T09:57:20+00:00 INFO [auth-service] User session validated successfully user_id=1304 latency=32ms
+2026-12-28T09:57:31+00:00 ERROR [payment-service] Payment gateway request failed status=503 latency=742ms
+2026-12-28T09:57:40+00:00 INFO [payment-service] Payment transaction processed order_id=3797 latency=115ms
+2026-12-28T09:57:54+00:00 WARN [auth-service] Authentication token expired user_id=3645 latency=64ms
+2026-12-28T09:58:07+00:00 ERROR [database] Database connection timeout pool exhausted latency=909ms
+2026-12-28T09:58:11+00:00 ERROR [database] Database connection timeout pool exhausted latency=1323ms
+2026-12-28T09:58:26+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=103ms
+2026-12-28T09:58:33+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=43ms
+2026-12-28T09:58:47+00:00 FATAL [payment-service] Transaction rollback interrupted: circuit breaker open latency=11209ms
+2026-12-28T09:58:55+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=44ms
+2026-12-28T09:59:07+00:00 INFO [inventory-service] Inventory sync completed items=5093 latency=59ms
+2026-12-28T09:59:18+00:00 INFO [payment-service] Payment transaction processed order_id=1885 latency=97ms
+2026-12-28T09:59:28+00:00 ERROR [database] Database connection timeout pool exhausted latency=1073ms
+2026-12-28T09:59:36+00:00 INFO [api-gateway] GET /api/orders completed status=200 latency=84ms
+2026-12-28T09:59:43+00:00 INFO [payment-service] Payment transaction processed order_id=8478 latency=130ms
+2026-12-28T09:59:54+00:00 WARN [api-gateway] Rate limit approaching for client id=701 latency=137ms
